@@ -435,4 +435,6 @@ Le site souffre de plusieurs manques (langue déclarée erronée, textes alterna
 | Textes réglementaires | **Aucun cité** (aucune source officielle disponible) |
 | Livrable | `docs/00-etude-ita.md` (ce document) |
 
-**Prochaine étape (phase 2)** : recherche web des politiques et pratiques publiées (universités, COPE, ENAI, guides des outils de référence) et rédaction de `docs/politique-seuils.md`, avec liens et réserve explicite sur l'absence de pourcentage universel.
+**Phase 2 livrée (1er décembre 2026)** : `docs/politique-seuils.md` — recherche de 25 sources (COPE, ENAI, ORI, Turnitin, Crossref, universités, CAMES, droit gabonais) et référentiel de seuils, de signaux et de procédure, avec réserve explicite sur l'absence de pourcentage universel.
+
+**Prochaine étape (phase 3)** : architecture technique, modèle de données, API, design system et maquettes.
